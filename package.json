@@ -1,0 +1,32 @@
+{
+  "name": "carrier-integration-service",
+  "version": "1.0.0",
+  "description": "Initializing repo",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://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@github.com/Kyalo460/Carrier-integration-service.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Kyalo460/Carrier-integration-service/issues"
+  },
+  "homepage": "https://github.com/Kyalo460/Carrier-integration-service#readme",
+  "dependencies": {
+    "axios": "^1.13.6",
+    "dotenv": "^17.3.1",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.5",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.18"
+  }
+}
